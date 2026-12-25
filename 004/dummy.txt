@@ -1,0 +1,9 @@
+When we do any kind of I/O in C, we do so through a piece of data that you get in the form of a FILE* type. This FILE* holds all the information 
+needed to communicate with the I/O subsystem about which file you have open, where you are in the file, and so on.
+
+FILE* name	Description
+stdin	Standard Input, generally the keyboard by default
+stdout	Standard Output, generally the screen by default
+stderr	Standard Error, generally the screen by default, as well
+
+./foo > output.txt 2> errors.txt   # This command is Unix-specific
