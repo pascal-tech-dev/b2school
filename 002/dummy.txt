@@ -1,0 +1,43 @@
+POINTERS:
+
+Computer memory holds data of all kinds, right? It’ll hold floats, ints, or whatever you have. To make memory easy to cope with, 
+each byte of memory is identified by an integer. These integers increase sequentially as you move up through memory44. You can think
+ of it as a bunch of numbered boxes, where each box holds a byte45 of data. Or like a big array where each element holds a byte, if 
+ you come from a language with arrays. The number that represents each box is called its address.
+
+* the definition of a pointer, a pointer is a variable that holds an address.
+
+Well, by a shocking surprise that must come as something of a shock to you, gentle reader, we use the address-of operator 
+(which happens to be an ampersand: “&”)to find the address of the data. Ampersand.
+
+The NULL Pointer
+Any pointer variable of any pointer type can be set to a special value called NULL. This indicates that this pointer doesn’t point to anything.
+
+*********************************************************************************************************************************************************************
+
+ARRAYS:
+ 
+But C only barely has arrays! As we’ll find out later, arrays are just syntactic sugar in C—they’re actually all pointers and stuff deep down.
+
+getting the length of arr:
+C doesn’t record this information55. You have to manage it separately in another variable.
+Since arrays are just pointers to the first element of the array under the hood, there’s no additional information recording the length
+
+arrays and pointers;
+
+*********************************************************************************************************************************************************************
+
+STRINGS:
+
+Well, turns out strings aren’t actually strings in C. That’s right! They’re pointers! Of course they are!
+
+string termination:
+A pointer to the first character in the string.
+A zero-valued byte (or NUL character65) somewhere in memory after the pointer that indicates the end of the string.
+
+char *s = "Hello!";  // Actually "Hello!\0" behind the scenes
+
+copying a string:
+You can’t copy a string through the assignment operator (=). All that does is make a copy of the pointer to the first character… 
+so you end up with two pointers to the same string:
+
